@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vtkbgcmr.github.io/crypto-route-guide-644/sitemap.xml
